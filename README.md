@@ -1,3 +1,4 @@
+
 [README (2).md](https://github.com/user-attachments/files/36380268/README.2.md)
 # NileMart Sales Data Warehouse
 
@@ -121,28 +122,26 @@ A 5-page report on the warehouse (file: `powerbi/NileMart.pbix`).
 
 ### Sales Overview
 KPI cards (total sales, quantity, orders, average order value), yearly and monthly trends, and sales by category, store type and payment method.
-
-![Sales Overview](images/01_sales_overview.png)
+<img width="1920" height="1080" alt="Screenshot (190)" src="https://github.com/user-attachments/assets/dcfedec0-6ad2-407a-a325-6981a0faffbd" />
 
 ### Customer Analysis
 Dynamic Top-N customers by sales (5 to 100, chosen with a slicer) and customer count by year.
 
-![Customer Analysis](images/02_customer_analysis.png)
+<img width="1920" height="1080" alt="Screenshot (191)" src="https://github.com/user-attachments/assets/47cf6efb-0ebd-4712-aab6-5896d7485a06" />
 
 ### Market Basket Analysis
 Three-product combinations scored by support, confidence and lift, with a recommendation tier for each.
-
-![Market Basket Analysis](images/03_market_basket.png)
+<img width="1920" height="1080" alt="Screenshot (192)" src="https://github.com/user-attachments/assets/bb71562d-b6a6-42da-b35c-31cd178e34a3" />
 
 ### Sales Exploration
 A decomposition tree that breaks the 831 co-purchased combinations down by marketing recommendation and then by product.
 
-![Sales Exploration](images/04_sales_exploration.png)
+<img width="1920" height="1080" alt="Screenshot (193)" src="https://github.com/user-attachments/assets/fb7e5481-a3cb-4f71-92b7-ad5f4c4db02e" />
 
 ### September Sales Investigation
 A category by month matrix with month-over-month change, filterable by year (shown for 2025).
 
-![September Sales Investigation](images/05_september_investigation.png)
+<img width="1920" height="1080" alt="Screenshot (194)" src="https://github.com/user-attachments/assets/bf75c9af-e879-4c76-8a8a-b4baf49c5100" />
 
 ### Key DAX measures
 
